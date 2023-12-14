@@ -22,7 +22,7 @@ TODO - 업로드 예정입니다.
 
 | 앱 기획서 | 백로그 | 기술 스택 |
 | -------- | -------- | -------- |
-| :pushpin: [앱 기획서](https://necessary-grin-f0b.notion.site/642e106ef6b64b89bfee712a60ac0ffc?pvs=4)     | :pushpin: [백로그](https://necessary-grin-f0b.notion.site/3f99b5aa8e2646a2a446d0278d7c31fa?pvs=4)     | :pushpin: [기술 스택](https://necessary-grin-f0b.notion.site/8b430dba9ae344ec91f87db96135ed72?pvs=4) |
+| :pushpin: [앱 기획서](https://necessary-grin-f0b.notion.site/642e106ef6b64b89bfee712a60ac0ffc?pvs=4)     | :pushpin: [백로그](https://github.com/orgs/boostcampwm2023/projects/119)     | :pushpin: [기술 스택](https://necessary-grin-f0b.notion.site/8b430dba9ae344ec91f87db96135ed72?pvs=4) |
 
 ## 🤝 우리의 약속
 
